@@ -10,7 +10,7 @@ export default function Footer() {
             <img src="/kavera-logo.png" alt="Kavera Cross" className="h-10 w-10 object-contain opacity-80" />
             <div>
               <p className="font-black text-white uppercase tracking-wider text-sm">KAVERA CROSS</p>
-              <p className="text-kavera-600 text-xs uppercase tracking-widest">{BRAND.city}, {BRAND.state}</p>
+              <p className="text-kavera-600 text-xs uppercase tracking-widest">Divinópolis, MG</p>
             </div>
           </div>
 
@@ -41,7 +41,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-6 border-t border-white/[0.04] text-center">
           <p className="text-gray-700 text-xs">
-            © {new Date().getFullYear()} Kavera Cross Musculação — {BRAND.city}, {BRAND.state}
+            © {new Date().getFullYear()} Kavera Cross Musculação — Divinópolis, MG
           </p>
         </div>
       </div>

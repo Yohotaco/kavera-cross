@@ -37,7 +37,7 @@ export default function Navbar() {
           <img src="/kavera-logo.png" alt={BRAND.name} className="h-10 w-10 object-contain" />
           <div>
             <p className="font-black text-white text-lg uppercase tracking-wider leading-none">KAVERA CROSS</p>
-            <p className="text-kavera-400 text-xs uppercase tracking-widest">{BRAND.city}</p>
+            <p className="text-kavera-400 text-xs uppercase tracking-widest">Divinópolis, MG</p>
           </div>
         </motion.div>
 

@@ -47,7 +47,7 @@ export default function Manifesto() {
               crescer.
             </p>
             <p className="text-gray-500 text-base leading-relaxed mb-8">
-              Localizada em {BRAND.city}, a Kavera tem turmas para todos os
+              Com duas unidades em Divinópolis, a Kavera tem turmas para todos os
               horários — de quem acorda cedo até quem sai tarde do trabalho.
             </p>
             <motion.button

@@ -44,7 +44,7 @@ export default function Hero() {
           transition={{ delay: 0.2 }}
           className="text-kavera-400 font-bold uppercase tracking-[0.4em] text-sm mb-4"
         >
-          ☠ {BRAND.city} ☠
+          ☠ Divinópolis, MG ☠
         </motion.p>
 
         <motion.h1
